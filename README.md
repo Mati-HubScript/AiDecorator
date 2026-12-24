@@ -80,3 +80,9 @@ GitHub repository, then open its **Actions** tab in your mobile browser and run
 `Build AI Decorator (Android)`. Download the `AI-Decorator-Android64` artifact
 from the completed workflow. The workflow uses Geode's official build action:
 https://github.com/geode-sdk/build-geode-mod
+
+
+## Build fix v0.1.4
+The previous CMake file did not add the Geode SDK as a CMake subdirectory
+before calling `setup_geode_mod`. The corrected file now loads the SDK's
+CMake functions first, following the official Geode example-mod template.
